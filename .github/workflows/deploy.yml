@@ -6,6 +6,8 @@ on:
   schedule:
     # 19:17 UTC = 台灣時間 03:17。避開整點：GitHub 排程在整點最壅塞，曾延遲 3 小時以上
     - cron: '17 19 * * *'
+    # 03:47 UTC = 台灣時間 11:47：午餐前再更新一次，也補上清晨那次延遲或失敗的情況
+    - cron: '47 3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -37,7 +39,7 @@ jobs:
 
       - name: Commit & push if changed
         run: |
-          # meta.json 每次都會更新檢查時間 → 每日一個 commit，也避免公開 repo 排程因 60 天無活動被停用
+          # meta.json 每次都會更新檢查時間 → 每日都有 commit，也避免公開 repo 排程因 60 天無活動被停用
           if [[ -n "$(git status --porcelain data/)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -69,11 +71,12 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Build static site
-        run: npm run build
+        # 建置時會向 Google Fonts 下載字型，偶爾失敗（2026-12-16 因此沒部署）：等一下再試一次
+        run: npm run build || (sleep 30 && npm run build)
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           # AdSense 設定在 repo 的 Settings → Secrets and variables → Actions → Variables
-          # 未設定時網站顯示灰底佔位框（見 lib/ads.ts）
+          # 未設定時不顯示廣告版位（見 lib/ads.ts）
           NEXT_PUBLIC_ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
           NEXT_PUBLIC_ADSENSE_SLOT_TOP: ${{ vars.ADSENSE_SLOT_TOP }}
           NEXT_PUBLIC_ADSENSE_SLOT_INFEED: ${{ vars.ADSENSE_SLOT_INFEED }}

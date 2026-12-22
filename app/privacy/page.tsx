@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: '速食優惠情報站如何使用 Cookie 與第三方廣告服務。',
 };
 
-const UPDATED = '2026-10-11';
+const UPDATED = '2026-12-22';
 
 export default function PrivacyPage() {
   return (
@@ -27,7 +27,7 @@ export default function PrivacyPage() {
             本站不需要註冊，也不會要求你提供姓名、電話、電子郵件等個人資料。搜尋與篩選都在你的瀏覽器中進行，不會傳送到本站伺服器。
           </p>
           <p className="mt-2">
-            我們只會在你的瀏覽器儲存「深色 / 淺色模式」偏好（localStorage），用來記住你的顯示設定，不包含任何可識別個人的資訊。
+            我們只會在你的瀏覽器儲存（localStorage）深色 / 淺色模式、列表顯示方式、收藏的優惠與常吃品牌，不會傳送到本站伺服器，也不包含任何可識別個人的資訊。清除瀏覽器資料即可刪除。
           </p>
         </section>
 

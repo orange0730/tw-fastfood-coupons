@@ -1,10 +1,10 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import clsx from 'clsx';
 import { ADSENSE_CLIENT, AD_SLOTS, INFEED_LAYOUT_KEY, adsEnabled } from '@/lib/ads';
 
-export type AdSlot = 'top' | 'infeed' | 'sidebar' | 'sticky';
+export type AdSlot = 'top' | 'infeed' | 'sidebar';
 
 declare global {
   interface Window {
@@ -12,53 +12,68 @@ declare global {
   }
 }
 
+/** 送出請求後多久還沒有廣告就收起版位（沒有廣告可填、被攔截、腳本載入失敗） */
+const EMPTY_AFTER_MS = 5_000;
+const PUSH_DELAY_MS = 300;
+
 /**
- * 廣告版位封裝：外層容器固定尺寸（避免 CLS），內層是 AdSense <ins>；
- * 未設定 AdSense 或該版位沒有廣告單元 ID 時，顯示灰底「贊助商廣告」佔位框。
+ * 廣告版位封裝：外層容器先預留固定尺寸（避免廣告載入時版面跳動），內層是 AdSense <ins>。
+ * 沒有設定 AdSense 時不渲染；有設定但沒有廣告時整個版位收起，不留空框。
  */
 const SLOT_STYLE: Record<AdSlot, string> = {
   // 手機 320x50 / 平板 728x90 / 桌機 970x90 — 以固定高度預留，寬度自適應
   top: 'h-[50px] md:h-[90px] w-full rounded-xl',
-  // 與優惠卡同尺寸（Grid 會撐滿同列高度）
+  // 大卡片模式：與優惠卡同尺寸（Grid 會撐滿同列高度）
   infeed: 'min-h-[360px] h-full rounded-2xl',
   // 300x600（lg 以上才顯示）
-  sidebar: 'hidden lg:flex h-[600px] w-[300px] rounded-2xl',
-  sticky: 'h-[50px] w-full max-w-[320px] rounded-md',
+  sidebar: 'h-[600px] w-[300px] rounded-2xl',
 };
 
-const SIZE_LABEL: Record<AdSlot, string> = {
-  top: '728 × 90 / 320 × 50',
-  infeed: '原生廣告',
-  sidebar: '300 × 600',
-  sticky: '320 × 50',
-};
-
-function AdUnit({ slot, adSlotId }: { slot: AdSlot; adSlotId: string }) {
+function AdUnit({ slot, adSlotId, onEmpty }: { slot: AdSlot; adSlotId: string; onEmpty: (empty: boolean) => void }) {
   const ref = useRef<HTMLModElement>(null);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+
+    // AdSense 會在 <ins> 寫入 data-ad-status="filled" / "unfilled"；較晚才填入時會再展開
+    const status = new MutationObserver(() => {
+      if (!el.dataset.adStatus) return;
+      clearTimeout(timer);
+      onEmpty(el.dataset.adStatus !== 'filled');
+    });
+    status.observe(el, { attributes: true, attributeFilter: ['data-ad-status'] });
 
     // 版位有實際寬度才請求廣告：手機上隱藏的側邊欄（寬度 0）不送請求，
     // 背景分頁載入時寬度為 0 也會等到可見再送，避免 AdSense「availableWidth=0」錯誤
     const tryPush = () => {
-      // 同一個 <ins> 只能 push 一次（React Strict Mode 會執行兩次 effect）
-      if (el.dataset.adsbygoogleStatus) return true;
       if (el.offsetWidth === 0) return false;
-      try {
-        (window.adsbygoogle = window.adsbygoogle || []).push({});
-      } catch {
-        // 廣告攔截器或腳本尚未載入：保留佔位框即可
+      // 同一個 <ins> 只能 push 一次（React Strict Mode 會執行兩次 effect）
+      if (!el.dataset.adsbygoogleStatus) {
+        try {
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+        } catch {
+          // 廣告攔截器或腳本尚未載入：逾時後收起
+        }
       }
+      if (!el.dataset.adStatus) timer = setTimeout(() => onEmpty(true), EMPTY_AFTER_MS);
       return true;
     };
 
-    if (tryPush()) return;
     const ro = new ResizeObserver(() => tryPush() && ro.disconnect());
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
+    // 稍等再送：從分享連結進來時，套用篩選會立刻重排列表並移除部分版位，
+    // 已送出卻找不到版位的請求會讓 AdSense 報錯（no_div）
+    const start = setTimeout(() => {
+      if (!tryPush()) ro.observe(el);
+    }, PUSH_DELAY_MS);
+    return () => {
+      clearTimeout(start);
+      clearTimeout(timer);
+      ro.disconnect();
+      status.disconnect();
+    };
+  }, [onEmpty]);
 
   const fluid = slot === 'infeed' && INFEED_LAYOUT_KEY;
   return (
@@ -73,31 +88,26 @@ function AdUnit({ slot, adSlotId }: { slot: AdSlot; adSlotId: string }) {
   );
 }
 
-export default function AdBanner({ slot, className }: { slot: AdSlot; className?: string }) {
-  const adSlotId = slot === 'sticky' ? '' : AD_SLOTS[slot];
-  // 正式環境：吸底版位交給 AdSense 錨定廣告，這裡不渲染任何東西
-  if (adsEnabled && slot === 'sticky') return null;
+export default function AdBanner({ slot, inList, className }: { slot: AdSlot; /** 放在精簡列表中：高度隨廣告內容 */ inList?: boolean; className?: string }) {
+  const [empty, setEmpty] = useState(false);
+  const adSlotId = AD_SLOTS[slot];
+  if (!adsEnabled || !adSlotId) return null;
 
   return (
-    <aside
-      aria-label="贊助商廣告"
-      data-ad-slot={slot}
-      className={clsx(
-        'relative flex flex-col items-center justify-center gap-0.5 overflow-hidden border border-stone-200 bg-stone-100 text-stone-400 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-500',
-        SLOT_STYLE[slot],
-        className,
-      )}
-    >
-      <span className="absolute left-2 top-1.5 z-10 text-[10px] font-medium tracking-wide">廣告</span>
-      {/* 佔位文字墊在廣告下方：廣告未填滿或被攔截時才會露出 */}
-      <span className="text-xs font-medium">贊助商廣告</span>
-      <span className="text-[11px] opacity-70 tabular">{SIZE_LABEL[slot]}</span>
-      {adsEnabled && adSlotId && (
-        // 固定尺寸版位以 margin-inline:auto 置中；fluid 資訊流撐滿卡片寬度
-        <div className="absolute inset-0">
-          <AdUnit slot={slot} adSlotId={adSlotId} />
+    <div className={clsx(className, empty && '!hidden')}>
+      <aside
+        aria-label="贊助商廣告"
+        data-ad-slot={slot}
+        className={clsx(
+          'relative overflow-hidden border border-stone-200 bg-stone-100 text-stone-400 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-500',
+          inList ? 'min-h-[104px] rounded-2xl' : SLOT_STYLE[slot],
+        )}
+      >
+        <span className="absolute left-2 top-1.5 z-10 text-[10px] font-medium tracking-wide">廣告</span>
+        <div className={inList ? undefined : 'absolute inset-0'}>
+          <AdUnit slot={slot} adSlotId={adSlotId} onEmpty={setEmpty} />
         </div>
-      )}
-    </aside>
+      </aside>
+    </div>
   );
 }

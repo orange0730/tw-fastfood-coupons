@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "tsc --noEmit",
     "seed": "tsx scripts/seed.ts",
-    "crawl": "tsx scripts/crawler.ts"
+    "crawl": "tsx scripts/crawler.ts",
+    "test": "tsx --test scripts/parse.test.ts lib/query.test.ts"
   },
   "dependencies": {
     "cheerio": "^1.0.0",

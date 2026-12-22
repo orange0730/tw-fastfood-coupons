@@ -2,59 +2,21 @@
 
 import { useState } from 'react';
 import clsx from 'clsx';
-import { ArrowUpRight, CalendarClock, Check, ChevronDown, Copy, ExternalLink, Globe, Smartphone, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Check, ChevronDown, Copy, Globe, Smartphone, Sparkles } from 'lucide-react';
 import { BRAND_MAP } from '@/lib/brands';
 import type { CouponView } from '@/types/coupon';
 import BrandMark from './BrandMark';
-
-const BTN_PRIMARY =
-  'flex h-11 items-center justify-center gap-1.5 rounded-xl bg-red-600 px-3 text-sm font-bold text-white transition-colors duration-150 hover:bg-red-700 active:bg-red-800';
-const BTN_SECONDARY =
-  'flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-xl border border-stone-200 px-3 text-sm font-semibold text-stone-700 transition-colors duration-150 hover:bg-stone-100 dark:border-stone-700 dark:text-stone-200 dark:hover:bg-stone-800';
-
-/** 點擊當下判斷裝置（不在 render 時判斷，避免與靜態 HTML 不一致） */
-function detectPlatform(): 'ios' | 'android' | 'other' {
-  const ua = navigator.userAgent;
-  // iPadOS 13+ 的 UA 與 Mac 相同，以觸控點數區分
-  if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ios';
-  if (/Android/i.test(ua)) return 'android';
-  return 'other';
-}
-
-/** 寫入剪貼簿；非 HTTPS / 舊瀏覽器 fallback 到 execCommand */
-function writeClipboard(text: string): Promise<void> {
-  if (navigator.clipboard?.writeText) return navigator.clipboard.writeText(text).catch(() => legacyCopy(text));
-  legacyCopy(text);
-  return Promise.resolve();
-}
-function legacyCopy(text: string) {
-  const ta = document.createElement('textarea');
-  ta.value = text;
-  ta.setAttribute('readonly', '');
-  ta.style.position = 'fixed';
-  ta.style.opacity = '0';
-  document.body.appendChild(ta);
-  ta.select();
-  document.execCommand('copy');
-  ta.remove();
-}
-
-function Expiry({ c }: { c: CouponView }) {
-  if (c.expired) return <span className="text-xs font-medium text-stone-400">已過期</span>;
-  if (c.endDateEstimated) return <span className="text-xs text-stone-500 dark:text-stone-400">期限依官網公告</span>;
-  const soon = c.daysLeft <= 7;
-  return (
-    <span
-      className={clsx(
-        'inline-flex items-center gap-1 text-xs font-medium tabular',
-        soon ? 'rounded-md bg-amber-100 px-1.5 py-0.5 text-amber-800 dark:bg-amber-500/15 dark:text-amber-300' : 'text-stone-500 dark:text-stone-400',
-      )}
-    >
-      <CalendarClock className="h-3.5 w-3.5" />
-      {c.daysLeft === 0 ? '今天截止' : soon ? `剩 ${c.daysLeft} 天` : `${c.endDate.slice(5).replace('-', '/')} 截止`}
-    </span>
-  );
-}
+import {
+  BTN_PRIMARY,
+  BTN_SECONDARY,
+  CouponDetails,
+  Expiry,
+  NewBadge,
+  SaveButton,
+  StorePicker,
+  useCouponActions,
+  type CouponItemProps,
+} from './coupon-actions';
 
 function Cover({ c }: { c: CouponView }) {
   const [failed, setFailed] = useState(false);
@@ -118,43 +80,10 @@ function Cover({ c }: { c: CouponView }) {
   );
 }
 
-export default function CouponCard({ coupon: c, onCopied }: { coupon: CouponView; onCopied: (msg: string) => void }) {
-  const [copied, setCopied] = useState(false);
+export default function CouponCard({ coupon: c, isNew, saved, onSave, onCopied }: CouponItemProps) {
   const [open, setOpen] = useState(false);
-  const [storePicker, setStorePicker] = useState(false);
-  const brand = BRAND_MAP[c.brand];
-  const orderUrl = c.orderUrl ?? brand.orderUrl;
-  const app = c.expired ? undefined : brand.app;
-
-  const copy = (msg: string): Promise<void> => {
-    if (!c.code) return Promise.resolve();
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1600);
-    onCopied(msg);
-    return writeClipboard(c.code);
-  };
-
-  // 一鍵開 App：先複製代碼（App 內需手動輸入），再依系統開啟商店頁（已安裝會顯示「打開」）；
-  // 電腦上沒有 App 可開，改在卡片內展開兩個商店連結
-  const openApp = async () => {
-    if (!app) return;
-    const platform = detectPlatform();
-    const url = platform === 'ios' ? app.ios : platform === 'android' ? app.android : undefined;
-    if (!url) {
-      setStorePicker((v) => !v);
-      return;
-    }
-    if (c.code) await copy(`已複製 ${c.code}，在 App 結帳時貼上`).catch(() => undefined);
-    window.location.href = url;
-  };
-
-  // 主要動作：
-  //  - 有網頁點餐 → 「前往點餐」（肯德基 / 達美樂的連結已帶入代碼；其他品牌有代碼則同時複製）
-  //  - 只有 App 能用的優惠（麥當勞、APP 專屬）→ 「開啟 App」為主，官網為輔
-  const needsManualCode = !!c.code && !c.codeAutoApplied;
-  const appFirst = !!app && (!orderUrl || c.tags.includes('APP 專屬'));
-  const ctaLabel = c.expired ? '已過期' : orderUrl ? (needsManualCode ? '複製代碼並點餐' : '前往點餐') : '查看活動';
-  const ctaHref = c.expired ? undefined : (orderUrl ?? c.sourceUrl);
+  const { brand, app, copied, copy, openApp, storePicker, needsManualCode, appFirst, hasOrder, ctaHref, onCta } = useCouponActions(c, onCopied);
+  const ctaLabel = c.expired ? '已過期' : hasOrder ? (needsManualCode ? '複製代碼並點餐' : '前往點餐') : '查看活動';
 
   return (
     <article
@@ -171,7 +100,11 @@ export default function CouponCard({ coupon: c, onCopied }: { coupon: CouponView
             <BrandMark brand={c.brand} size="xs" />
             {brand.name}
           </span>
-          <Expiry c={c} />
+          <span className="flex items-center gap-1">
+            {isNew && <NewBadge />}
+            <Expiry c={c} />
+            <SaveButton title={c.title} saved={saved} onClick={() => onSave(c.id)} className="-my-2 -mr-2 h-9 w-9" />
+          </span>
         </div>
 
         <h3 className="mt-2.5 line-clamp-2 text-[15px] font-bold leading-snug text-stone-900 dark:text-stone-50">{c.title}</h3>
@@ -236,7 +169,7 @@ export default function CouponCard({ coupon: c, onCopied }: { coupon: CouponView
                     href={ctaHref}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    onClick={() => needsManualCode && copy(`已複製 ${c.code}，到結帳頁貼上即可`)}
+                    onClick={onCta}
                     className={BTN_SECONDARY}
                   >
                     <Globe className="h-4 w-4" />
@@ -251,7 +184,7 @@ export default function CouponCard({ coupon: c, onCopied }: { coupon: CouponView
                   target="_blank"
                   rel="noopener noreferrer nofollow"
                   aria-disabled={!ctaHref}
-                  onClick={() => needsManualCode && copy(`已複製 ${c.code}，到結帳頁貼上即可`)}
+                  onClick={onCta}
                   className={clsx(
                     'flex-1',
                     ctaHref ? BTN_PRIMARY : 'pointer-events-none flex h-11 items-center justify-center rounded-xl bg-stone-200 text-sm font-bold text-stone-500 dark:bg-stone-800',
@@ -281,57 +214,8 @@ export default function CouponCard({ coupon: c, onCopied }: { coupon: CouponView
             </button>
           </div>
 
-          {storePicker && app && (
-            <div className="mt-3 rounded-xl bg-stone-50 p-3 text-[13px] leading-relaxed text-stone-600 dark:bg-stone-950/40 dark:text-stone-300">
-              <p>
-                在手機上點「App」會直接開啟 <strong className="font-semibold text-stone-800 dark:text-stone-100">{app.name}</strong>{' '}
-                的商店頁，已安裝會顯示「打開」。
-                {c.code && <> 優惠代碼 <span className="font-mono font-semibold">{c.code}</span> 請在 App 結帳時輸入。</>}
-              </p>
-              <div className="mt-2.5 flex gap-2">
-                {app.ios && (
-                  <a href={app.ios} target="_blank" rel="noopener noreferrer" className={clsx(BTN_SECONDARY, 'flex-1')}>
-                    App Store
-                  </a>
-                )}
-                {app.android && (
-                  <a href={app.android} target="_blank" rel="noopener noreferrer" className={clsx(BTN_SECONDARY, 'flex-1')}>
-                    Google Play
-                  </a>
-                )}
-              </div>
-            </div>
-          )}
-
-          {open && (
-            <div id={`${c.id}-details`} className="mt-3 space-y-2 rounded-xl bg-stone-50 p-3 text-[13px] leading-relaxed text-stone-600 dark:bg-stone-950/40 dark:text-stone-300">
-              {c.conditions && <p>{c.conditions}</p>}
-              <dl className="grid grid-cols-[auto,1fr] gap-x-3 gap-y-1 text-xs tabular">
-                {c.startDate && (
-                  <>
-                    <dt className="text-stone-400">開始</dt>
-                    <dd>{c.startDate}</dd>
-                  </>
-                )}
-                <dt className="text-stone-400">截止</dt>
-                <dd>{c.endDateEstimated ? '官方未公布，依官網為準' : c.endDate}</dd>
-                {c.tags.length > 0 && (
-                  <>
-                    <dt className="text-stone-400">分類</dt>
-                    <dd>{c.tags.join('、')}</dd>
-                  </>
-                )}
-              </dl>
-              <a
-                href={c.sourceUrl}
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="inline-flex items-center gap-1 text-xs font-medium text-red-600 hover:underline dark:text-red-400"
-              >
-                官方活動頁 <ExternalLink className="h-3 w-3" />
-              </a>
-            </div>
-          )}
+          {storePicker && <StorePicker c={c} />}
+          {open && <CouponDetails c={c} />}
         </div>
       </div>
     </article>
