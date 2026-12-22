@@ -11,7 +11,7 @@ export function fmtTaipei(iso: string | null | undefined) {
 }
 
 /** 列出每個官方來源與最近一次抓取狀態，讓使用者自行查證 */
-export default function SourcesPanel({ meta }: { meta: CrawlMeta | null }) {
+export default function SourcesPanel({ meta, stale }: { meta: CrawlMeta | null; stale: Record<string, string> }) {
   if (!meta) return null;
   return (
     <section aria-labelledby="sources-title" className="mt-12">
@@ -19,7 +19,7 @@ export default function SourcesPanel({ meta }: { meta: CrawlMeta | null }) {
         資料來源
       </h2>
       <p className="mt-1 text-sm text-stone-500 dark:text-stone-400">
-        所有優惠都直接取自品牌官網，每日自動檢查一次。點來源名稱可到官網查證。最後檢查：
+        所有優惠都直接取自品牌官網，每日自動檢查。點來源名稱可到官網查證。最後檢查：
         <span className="tabular">{fmtTaipei(meta.checkedAt)}</span>
       </p>
 
@@ -40,7 +40,7 @@ export default function SourcesPanel({ meta }: { meta: CrawlMeta | null }) {
                 <span className="truncate">{s.label}</span>
                 <ExternalLink className="h-3 w-3 shrink-0" />
               </a>
-              {s.ok ? (
+              {!(s.brand in stale) ? (
                 <p className="mt-0.5 flex items-center gap-1 text-xs text-stone-500 dark:text-stone-400">
                   <CircleCheck className="h-3.5 w-3.5 text-emerald-600" />
                   正常 · <span className="tabular">{s.count}</span> 則
@@ -48,7 +48,7 @@ export default function SourcesPanel({ meta }: { meta: CrawlMeta | null }) {
               ) : (
                 <p className="mt-0.5 flex items-center gap-1 text-xs text-amber-700 dark:text-amber-400">
                   <CircleAlert className="h-3.5 w-3.5" />
-                  今日無法連線，顯示 <span className="tabular">{fmtTaipei(s.lastSuccess)}</span> 的資料
+                  官網暫時無法自動讀取，上次成功 <span className="tabular">{fmtTaipei(s.lastSuccess)}</span>
                 </p>
               )}
             </div>

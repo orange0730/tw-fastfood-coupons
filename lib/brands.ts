@@ -91,4 +91,4 @@ export const BRANDS: BrandInfo[] = [
 
 export const BRAND_MAP = Object.fromEntries(BRANDS.map((b) => [b.id, b])) as Record<BrandId, BrandInfo>;
 
-export const QUICK_TAGS = ['買一送一', '百元有找', '早餐', '外送', '外帶', 'APP 專屬', '套餐'] as const;
+export const QUICK_TAGS = ['買一送一', '早餐', '外送', '外帶', 'APP 專屬', '套餐'] as const;

@@ -24,10 +24,43 @@ Subway 台灣官網沒有公開優惠資訊，暫不收錄。
 
 ## 運作方式
 
-- `scripts/crawler.ts` 每日台灣時間約 03:17 由 GitHub Actions 執行（GitHub 排程可能延遲），結果寫入 `data/coupons.json`。
+- `scripts/crawler.ts` 每日台灣時間約 03:17 與 11:47 由 GitHub Actions 執行（GitHub 排程可能延遲），結果寫入 `data/coupons.json`。
 - 每次執行也會更新 `data/meta.json`（檢查時間、各來源狀態），網站顯示「最後檢查」時間與「資料來源」狀態；超過 36 小時未更新會顯示提醒。
 - 接著以 Next.js 靜態輸出（`output: 'export'`）建置，部署到 GitHub Pages。篩選、搜尋、排序都在瀏覽器端進行（`lib/query.ts`）。
-- 任一來源失敗時保留該品牌上次的資料；官方下架的優惠會在下次爬取時移除。
+- 任一來源失敗時保留該品牌上次的資料，過期後移除；連續 3 天失敗，網站會標示該品牌暫時無法更新並附官網連結。官方下架的優惠會在下次爬取時移除。
+- 官網明確拒絕自動讀取時（403、驗證頁）不繞過。目前摩斯官網有防機器人驗證，無法自動更新，可用下面的方式手動補充。
+- 適合人數由 `lib/people.ts` 依名稱與份量推估，並非官方資訊。
+- 篩選條件會寫進網址，可直接分享，例：`?brand=kfc&people=2&sort=price`。收藏與常吃品牌只存在使用者的瀏覽器。
+
+### 手動補充優惠
+
+編輯 `data/manual.json`（可直接在 GitHub 網頁上改），存檔後網站會自動重新部署，過了 `endDate` 就不再顯示：
+
+```json
+[
+  {
+    "brand": "mos",
+    "title": "優惠名稱",
+    "discountPrice": 99,
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-31",
+    "tags": ["套餐"],
+    "sourceUrl": "https://www.mos.com.tw/"
+  }
+]
+```
+
+`brand`、`title`、`startDate`、`endDate`、`sourceUrl` 必填，格式有誤時建置會失敗並指出是第幾筆。
+
+### 從 Raspberry Pi 更新（選用）
+
+麥當勞官網會拒絕 GitHub 機房的連線，從家用網路則可正常讀取。`ops/pi/` 的 systemd timer 每天約 10:40 在 Pi 上執行同一支爬蟲並推回 `main`；GitHub 的排程照常執行，抓不到麥當勞時會沿用 Pi 的資料。需要一把有寫入權限的 deploy key，以及放在 `/home/orange/tw-fastfood-coupons` 的專用 clone：
+
+```bash
+sudo cp ops/pi/coupons-update.{service,timer} /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now coupons-update.timer
+```
 
 ## 開發
 
@@ -35,6 +68,7 @@ Subway 台灣官網沒有公開優惠資訊，暫不收錄。
 npm install
 npm run crawl   # 抓取最新優惠（或 npm run seed 產生離線示範資料）
 npm run dev     # http://localhost:3000
+npm test        # 解析、篩選與排序的測試
 ```
 
 ## 聲明

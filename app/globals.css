@@ -65,10 +65,6 @@
 .adslot-infeed {
   width: 100%;
 }
-/* 沒有廣告可填時隱藏，露出底下的佔位框 */
-.adsbygoogle[data-ad-status='unfilled'] {
-  display: none !important;
-}
 
 @media (prefers-reduced-motion: reduce) {
   *,

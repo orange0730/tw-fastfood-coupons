@@ -13,9 +13,10 @@
     "id": "burgerking-330506",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "皇家華堡安格斯雙套餐",
@@ -31,9 +32,10 @@
     "id": "burgerking-331710",
     "brand": "burgerking",
     "startDate": "2026-12-22",
+    "firstSeen": "2026-12-22",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "洋蔥圈(小)買一送一",
@@ -50,9 +52,10 @@
     "id": "burgerking-331763",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-12T16:00:31.099Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "四塊雞塊買一送一",
@@ -69,9 +72,10 @@
     "id": "burgerking-331765",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-12T16:00:31.099Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "中杯飲料買一送一",
@@ -88,9 +92,10 @@
     "id": "burgerking-331943",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-12T15:59:46.608Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "超省自由配 169",
@@ -104,9 +109,10 @@
     "id": "burgerking-332242",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "薯條(小)買一送一",
@@ -123,9 +129,10 @@
     "id": "burgerking-332319",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-12T16:00:31.099Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "安格斯獨享盛宴",
@@ -138,9 +145,10 @@
     "id": "burgerking-332808",
     "brand": "burgerking",
     "startDate": "2026-10-19",
+    "firstSeen": "2026-10-19",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "安格斯自由配",
@@ -153,9 +161,10 @@
     "id": "burgerking-332810",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "捲捲德腸單人霸主餐",
@@ -168,9 +177,10 @@
     "id": "burgerking-332862",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "辣薯球(小)買一送一",
@@ -187,9 +197,10 @@
     "id": "burgerking-332866",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-12T16:00:31.099Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "皇家華堡雙套餐",
@@ -204,9 +215,10 @@
     "id": "burgerking-333562",
     "brand": "burgerking",
     "startDate": "2026-10-12",
+    "firstSeen": "2026-10-12",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "白雪乳酪皇家華堡餐",
@@ -220,9 +232,10 @@
     "id": "burgerking-333695",
     "brand": "burgerking",
     "startDate": "2026-12-01",
+    "firstSeen": "2026-12-01",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-01T08:59:12.587Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "白雪乳酪烤雞堡餐",
@@ -236,9 +249,10 @@
     "id": "burgerking-333697",
     "brand": "burgerking",
     "startDate": "2026-12-01",
+    "firstSeen": "2026-12-01",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-01T08:59:12.587Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "白雪乳酪雙人餐",
@@ -254,9 +268,10 @@
     "id": "burgerking-333699",
     "brand": "burgerking",
     "startDate": "2026-12-01",
+    "firstSeen": "2026-12-01",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-01T08:59:12.587Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "兩堡任選自由配$129",
@@ -270,9 +285,10 @@
     "id": "burgerking-333721",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "1+1 49元",
@@ -288,9 +304,10 @@
     "id": "burgerking-333723",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "1+1 89元",
@@ -306,14 +323,16 @@
     "id": "burgerking-333727",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "洋蔥圈烤牛堡+4塊雞塊+中飲",
     "description": "限時6折！折後只要109元！烤牛堡搭配酥脆洋蔥圈，再加上4塊雞塊與中飲，濃郁美味一次享受！（原價182元）",
     "discountPrice": 109,
+    "originalPrice": 182,
     "tags": [
       "套餐"
     ],
@@ -324,14 +343,16 @@
     "id": "burgerking-333729",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:25:31.168Z"
   },
   {
     "title": "田園烤牛堡+4塊雞塊+中飲",
     "description": "限時優惠享65折只要 119元！清爽風味x火烤牛肉，搭配4塊雞塊與中飲，牛肉控直接開吃！（原價182元）",
     "discountPrice": 119,
+    "originalPrice": 182,
     "tags": [
       "套餐"
     ],
@@ -342,14 +363,16 @@
     "id": "burgerking-333733",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:25:31.168Z"
   },
   {
     "title": "西部小華堡+4塊雞塊+中飲",
     "description": "限時優惠129元，現省73元快來駕馭西部煙燻風味西部小華堡配上4塊雞塊與中飲，獨享美味！ (原價202元)",
     "discountPrice": 129,
+    "originalPrice": 202,
     "tags": [
       "套餐"
     ],
@@ -360,14 +383,16 @@
     "id": "burgerking-333735",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:25:31.168Z"
   },
   {
     "title": "脆洋蔥牛肉堡+洋蔥圈烤牛堡+中薯+雞薯條4入+中飲X2",
     "description": "限時57折！折後只要199元！脆洋蔥牛肉堡＋洋蔥圈烤牛堡，雙份洋蔥香氣加倍升級！再搭配中薯、雞薯條4入與兩杯中飲，漢堡、點心一次備齊！（原價348元）",
     "discountPrice": 199,
+    "originalPrice": 348,
     "tags": [
       "套餐"
     ],
@@ -378,14 +403,16 @@
     "id": "burgerking-333737",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:25:31.168Z"
   },
   {
     "title": "雙起士牛肉堡+田園烤牛堡+中薯+雞薯條4入+中飲X2",
     "description": "限時59折！折後只要199元！清爽田園烤牛堡+雙層濃郁起士堡搭配中薯、雞薯條4入與兩杯中飲，雙重火烤牛肉饗宴！（原價338元）",
     "discountPrice": 199,
+    "originalPrice": 338,
     "tags": [
       "套餐"
     ],
@@ -396,14 +423,16 @@
     "id": "burgerking-333739",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:25:31.168Z"
   },
   {
     "title": "田園烤牛堡+西部小華堡+中薯+雞薯條4入+中飲X2",
     "description": "限時優惠 219元，現省149元！ 田園烤牛堡搭配西部小華堡，清爽風味vs煙燻香味，再加上中薯、雞薯條4入與兩杯中飲，雙重美味一次帶走！（原價368元）",
     "discountPrice": 219,
+    "originalPrice": 368,
     "tags": [
       "套餐"
     ],
@@ -414,9 +443,10 @@
     "id": "burgerking-333741",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:25:31.168Z"
   },
   {
     "title": "1+1_69元",
@@ -432,9 +462,10 @@
     "id": "burgerking-333760",
     "brand": "burgerking",
     "startDate": "2026-11-16",
+    "firstSeen": "2026-11-16",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-15T23:24:50.496Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "門市優惠券（最新一期）",
@@ -449,13 +480,13 @@
     "id": "burgerking-store-coupon",
     "brand": "burgerking",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-11T09:46:34.771Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "買大送大樂無邊",
-    "description": "BOGO",
     "code": "616394",
     "tags": [
       "買一送一"
@@ -468,13 +499,13 @@
     "id": "dominos-616394",
     "brand": "dominos",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-07T01:16:35.776Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
-    "title": "指鍵陀螺餐-",
-    "description": "keychron",
+    "title": "指鍵陀螺餐",
     "code": "741668",
     "tags": [],
     "imageUrl": "https://www.dominos.com.tw/media/33ydi54m/%E6%8C%87%E9%8D%B5%E9%99%80%E8%9E%BA%E9%A4%90-banner-500x500.jpg",
@@ -485,13 +516,14 @@
     "id": "dominos-741668",
     "brand": "dominos",
     "startDate": "2026-12-15",
+    "firstSeen": "2026-12-15",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-15T14:42:44.407Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
-    "title": "樂無邊1099-",
-    "description": "1099",
+    "title": "樂無邊1099",
+    "discountPrice": 1099,
     "code": "818946",
     "tags": [],
     "imageUrl": "https://www.dominos.com.tw/media/styb542d/%E6%A8%82%E7%84%A1%E9%82%8A1099-banner-500x500.jpg",
@@ -502,9 +534,10 @@
     "id": "dominos-818946",
     "brand": "dominos",
     "startDate": "2026-12-22",
+    "firstSeen": "2026-12-22",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "經典分享桶",
@@ -524,9 +557,10 @@
     "id": "kfc-50497",
     "brand": "kfc",
     "startDate": "2026-12-15",
+    "firstSeen": "2026-12-15",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-15T14:42:44.407Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "青花椒咔啦雞腿堡x1 + 花生熔岩咔啦雞腿堡x1 + 4塊上校雞塊x1 + 冰無糖綠茶(小)x2",
@@ -543,9 +577,10 @@
     "id": "kfc-50508",
     "brand": "kfc",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-11T10:19:48.798Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "咔啦雞腿堡x2 + 4塊上校雞塊x1 + 點心盒E(原味蛋撻x2) + 冰無糖綠茶(小)x2",
@@ -562,9 +597,10 @@
     "id": "kfc-50510",
     "brand": "kfc",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-11T10:19:48.798Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "咔啦雞腿堡x2 + 4塊上校雞塊x1 + 點心盒E(原味蛋撻x2) + 冰無糖綠茶(小)x2",
@@ -581,9 +617,10 @@
     "id": "kfc-50511",
     "brand": "kfc",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-27T23:00:34.779Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "咔啦脆雞x2 + 百事可樂(小)x1",
@@ -600,9 +637,29 @@
     "id": "kfc-50513",
     "brand": "kfc",
     "startDate": "2026-12-15",
+    "firstSeen": "2026-12-15",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-15T14:42:44.407Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
+  },
+  {
+    "title": "北海道特濃牛奶蛋撻嚐鮮券",
+    "description": "原味蛋撻x1 + 北海道特濃牛奶蛋撻x1",
+    "code": "50553",
+    "discountPrice": 101,
+    "tags": [],
+    "imageUrl": "https://kfcoosfs.kfcclub.com.tw/OLO%E7%9B%AE%E9%8C%84%E5%9C%96-50553-%E5%8C%97%E6%B5%B7%E9%81%93%E7%89%B9%E6%BF%83%E7%89%9B%E5%A5%B6%E8%9B%8B%E6%92%BB%E5%9A%90%E9%AE%AE%E5%88%B8.jpg",
+    "conditions": "點心救嘴饞。供應時段與適用門市依官網結帳頁為準。",
+    "orderUrl": "https://www.kfcclub.com.tw/meal/LB881?couponProduct=50553",
+    "codeAutoApplied": true,
+    "sourceUrl": "https://www.kfcclub.com.tw/coupon",
+    "id": "kfc-50553",
+    "brand": "kfc",
+    "startDate": "2026-12-22",
+    "firstSeen": "2026-12-22",
+    "endDate": "2026-12-29",
+    "endDateEstimated": true,
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "無骨分享桶",
@@ -622,9 +679,10 @@
     "id": "kfc-50565",
     "brand": "kfc",
     "startDate": "2026-12-15",
+    "firstSeen": "2026-12-15",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-15T14:42:44.407Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "無骨分享桶(煙燻綠醬)",
@@ -644,30 +702,48 @@
     "id": "kfc-50569",
     "brand": "kfc",
     "startDate": "2026-12-15",
+    "firstSeen": "2026-12-15",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-15T14:42:44.407Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
-    "title": "午茶鹹點推薦：辣味麥克鷄塊 爽辣夠味",
-    "description": "辣味麥克鷄塊 爽辣夠味！下午茶宵夜就是愛這味",
-    "discountPrice": 45,
-    "priceFrom": true,
+    "title": "寵愛毛孩一起來！台灣麥當勞首次推出寵物玩具，12/16起【寵物趣咬玩具】全台麥當勞限量登場",
+    "description": "麥當勞【寵物趣咬玩具】寵愛登場！",
+    "discountPrice": 199,
     "tags": [
-      "百元有找"
+      "套餐"
     ],
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-20",
-    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/H_0902SpiMcNugget.png",
-    "conditions": "麥當勞辣味麥克鷄塊供應時間自2026年9月2日上午10:30起至2026年10月20日或售完為止麥克鷄塊沾醬供應規則：每份4塊或6塊麥克鷄塊提供沾醬1盒、每份10塊麥克鷄塊提供沾醬2盒。",
-    "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/0902SpicyMcNuggets.html",
-    "id": "mcdonalds-0902SpicyMcNuggets",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-19",
+    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/H_1216Doggy.jpg",
+    "conditions": "「寵物趣咬玩具」自2026年12月16日上午10:30開始販售至2027年1月19日或售完為止每購買一份套餐【早餐套餐、超值全餐、麥當勞分享盒】即可以優惠價199元加購「寵物趣咬玩具」乙個（單購價 219元），每份套餐限加購乙個。",
+    "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/1216-Happy-Doggy.html",
+    "id": "mcdonalds-1216-Happy-Doggy",
     "brand": "mcdonalds",
-    "updatedAt": "2026-10-12T16:00:31.099Z"
+    "firstSeen": "2026-12-22",
+    "updatedAt": "2026-12-22T14:19:35.208Z"
+  },
+  {
+    "title": "呆萌爆擊！奶昔大哥雲朵包 限量熱銷中",
+    "description": "買套餐加價 $359，就能把奶昔大哥「袋」著走！限量周邊「奶昔大哥雲朵包」輕盈好揹，更有超大容量，錢包、 17 吋筆電通通裝得下，實用與可愛一次擁有！",
+    "tags": [
+      "套餐"
+    ],
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-29",
+    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/0112SHAKE_H.jpg",
+    "conditions": "實際優惠內容以麥當勞APP及門市公告為準。",
+    "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/20251119grimaceshere.html",
+    "id": "mcdonalds-20251119grimaceshere",
+    "brand": "mcdonalds",
+    "firstSeen": "2026-12-22",
+    "endDateEstimated": true,
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "2026麥當勞甜心卡買A送B享優惠！甜心數位e卡線上輕鬆買",
-    "description": "2026霹靂甜心卡 3/18優惠登場震撼江湖",
+    "description": "2026霹靂甜心卡 買A送B享優惠",
     "discountPrice": 39,
     "tags": [
       "買一送一",
@@ -676,221 +752,60 @@
     ],
     "startDate": "2026-10-12",
     "endDate": "2027-03-31",
-    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/0318DessertCard_Hero.jpg",
+    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/H_1008CARD.jpg",
     "conditions": "： 「2026甜心卡」卡包(內含甜心卡乙張、數位序號乙組)自2026年3月18日開始販售至售完為止。",
     "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/2026_DessertCard.html",
     "id": "mcdonalds-2026_DessertCard",
     "brand": "mcdonalds",
-    "updatedAt": "2026-10-12T15:59:46.608Z"
+    "firstSeen": "2026-10-12",
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
-    "title": "麥當勞1+1星級點，$50/$69超值組合隨意搭",
-    "description": "1+1星級點$50起",
-    "discountPrice": 50,
-    "priceFrom": true,
+    "title": "2027全新得來速VIP卡，汽機車族的省錢小卡，必須擁有！",
+    "description": "2027得來速貴賓卡 憑此畫面消費+$10 即享專屬優惠美味3選1",
     "tags": [
-      "百元有找"
+      "外帶"
     ],
     "startDate": "2026-10-12",
-    "endDate": "2026-10-20",
-    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/PlanP_BA_Menu_0428.png",
-    "conditions": "： 1+1星級點組合供應時間為上午10:30至凌晨5:00。",
-    "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/BAOneMenu.html",
-    "id": "mcdonalds-BAOneMenu",
-    "brand": "mcdonalds",
-    "endDateEstimated": true,
-    "updatedAt": "2026-10-12T15:59:46.608Z"
-  },
-  {
-    "title": "麥當勞2026得來速貴賓卡，憑卡享VIP專屬優惠",
-    "description": "得來速VIP貴賓卡，全年享專屬優惠",
-    "tags": [],
-    "startDate": "2026-10-12",
-    "endDate": "2026-12-31",
-    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2025/1105DTVIP_HERO.jpg",
+    "endDate": "2027-12-31",
+    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/H_2027DTVIP.jpg",
     "conditions": "實際優惠內容以麥當勞APP及門市公告為準。",
     "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/DTVIPCard.html",
     "id": "mcdonalds-DTVIPCard",
     "brand": "mcdonalds",
-    "updatedAt": "2026-10-12T15:59:46.608Z"
+    "firstSeen": "2026-10-12",
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "點心推薦：法點自由配！現烤法式點心搭配McCafé享優惠",
     "description": "法國直送！現烤法點每日新鮮出爐",
     "tags": [],
     "startDate": "2026-10-12",
-    "endDate": "2026-10-20",
+    "endDate": "2026-12-29",
     "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2025/McCafe%CC%81-%E6%B3%95%E9%BB%9E%E8%87%AA%E7%94%B1%E9%85%8D_2336x1040_0314.png",
     "conditions": "實際優惠內容以麥當勞APP及門市公告為準。",
     "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/McCafe-Bakery.html",
     "id": "mcdonalds-McCafe-Bakery",
     "brand": "mcdonalds",
+    "firstSeen": "2026-10-12",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-12T15:59:46.608Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
-    "title": "用麥當勞APP點歡樂送2.0超便利，滿$350贈麥克鷄塊",
-    "description": "麥當勞APP「歡樂送2.0」，享專屬優惠券天天送！消費滿$350，就送「6塊麥克鷄塊」",
+    "title": "下載註冊麥當勞APP，會員消費獨享回饋優惠",
+    "description": "麥當勞APP新功能手機點餐上線！下載並註冊麥當勞APP，累積每一筆消費，讓每一塊錢都變成 M Point，還有不定期會員專屬回饋與優惠券等你來發現，即刻開始你的",
     "tags": [
-      "外送",
       "APP 專屬"
     ],
     "startDate": "2026-09-23",
-    "endDate": "2026-10-13",
-    "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/H_0923MDS-OneApp.png",
+    "endDate": "2026-12-29",
     "conditions": "麥當勞 APP 僅相容於 iOS 17 以上或Android 10.0.0 以上版本之智慧型手機，GooglePlay商店須更新至最新版本並通過驗證，且需於網路連線良好狀態下使用。",
     "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/digital/mcdapp.html",
     "id": "mcdonalds-mcdapp",
     "brand": "mcdonalds",
-    "updatedAt": "2026-10-12T16:00:31.099Z"
-  },
-  {
-    "title": "職場霸凌防治措施、申訴及懲戒處理規範",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1039",
-    "id": "mos-1039",
-    "brand": "mos",
+    "firstSeen": "2026-09-23",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
-  },
-  {
-    "title": "安心食品服務股份有限公司聲明稿",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1044",
-    "id": "mos-1044",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
-  },
-  {
-    "title": "安心食品服務股份有限公司聲明稿-0707",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1045",
-    "id": "mos-1045",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
-  },
-  {
-    "title": "安心食品服務股份有限公司聲明稿-0710",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1046",
-    "id": "mos-1046",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
-  },
-  {
-    "title": "MOS咖啡日常與SOUSOU遇見美好生活",
-    "startDate": "2026-10-16",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "imageUrl": "https://www.mos.com.tw/upload/banner/20261208_091612_095.jpg",
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1062",
-    "id": "mos-1062",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
-  },
-  {
-    "title": "安心食品服務股份有限公司聲明稿20",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1071",
-    "id": "mos-1071",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
-  },
-  {
-    "title": "安心食品服務股份有限公司聲明稿20",
-    "startDate": "2026-11-28",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1090",
-    "id": "mos-1090",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-11-28T02:02:02.019Z"
-  },
-  {
-    "title": "2026聖誕歡聚",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "imageUrl": "https://www.mos.com.tw/upload/banner/20261130_145115_084.jpg",
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1091",
-    "id": "mos-1091",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-01T08:59:12.587Z"
-  },
-  {
-    "title": "2026 MOS歲末感恩祭",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "imageUrl": "https://www.mos.com.tw/upload/banner/20261208_091531_039.jpg",
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=1093",
-    "id": "mos-1093",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
-  },
-  {
-    "title": "多元支付",
-    "startDate": "2026-11-10",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "imageUrl": "https://www.mos.com.tw/upload/banner/20260224_120708_073.jpg",
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=698",
-    "id": "mos-698",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-11-10T02:15:08.344Z"
-  },
-  {
-    "title": "性騷擾防治措施、申訴及調查處理要點",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=875",
-    "id": "mos-875",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
-  },
-  {
-    "title": "人資系統招標公告",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-15",
-    "tags": [],
-    "orderUrl": "https://weborder.mos.com.tw/",
-    "sourceUrl": "https://www.mos.com.tw/news/news.aspx?id=959",
-    "id": "mos-959",
-    "brand": "mos",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "3個大比薩$888起",
@@ -906,9 +821,10 @@
     "id": "pizzahut-11211",
     "brand": "pizzahut",
     "startDate": "2026-12-22",
+    "firstSeen": "2026-12-22",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "外帶限定-單點大比薩半價",
@@ -922,9 +838,10 @@
     "id": "pizzahut-11232",
     "brand": "pizzahut",
     "startDate": "2026-12-19",
+    "firstSeen": "2026-12-19",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-18T22:52:41.609Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "個人比薩+$1多一個副食",
@@ -938,9 +855,10 @@
     "id": "pizzahut-12337",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-11T10:19:19.802Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "必勝雙人套餐$299",
@@ -956,9 +874,10 @@
     "id": "pizzahut-14218",
     "brand": "pizzahut",
     "startDate": "2026-12-18",
+    "firstSeen": "2026-12-18",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-17T22:53:07.980Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "一公尺派對盒",
@@ -974,9 +893,10 @@
     "id": "pizzahut-15148",
     "brand": "pizzahut",
     "startDate": "2026-12-21",
+    "firstSeen": "2026-12-21",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-20T22:33:06.134Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "外帶大比薩送大比薩（火山系列）",
@@ -992,9 +912,10 @@
     "id": "pizzahut-15352",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "外帶限定-人氣美味單點大比薩6折",
@@ -1008,9 +929,10 @@
     "id": "pizzahut-15787",
     "brand": "pizzahut",
     "startDate": "2026-12-19",
+    "firstSeen": "2026-12-19",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-18T22:52:41.609Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "全家開吃餐 $499起",
@@ -1029,9 +951,10 @@
     "id": "pizzahut-15856",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-11T10:19:19.802Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "手工義式薄比薩_雙人餐",
@@ -1047,9 +970,10 @@
     "id": "pizzahut-17508",
     "brand": "pizzahut",
     "startDate": "2026-12-18",
+    "firstSeen": "2026-12-18",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-17T22:53:07.980Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "副食買A送B / $69起",
@@ -1063,9 +987,10 @@
     "id": "pizzahut-17620",
     "brand": "pizzahut",
     "startDate": "2026-12-18",
+    "firstSeen": "2026-12-18",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-17T22:53:07.980Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "個人比薩3個 $259",
@@ -1081,9 +1006,10 @@
     "id": "pizzahut-18124",
     "brand": "pizzahut",
     "startDate": "2026-12-21",
+    "firstSeen": "2026-12-21",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-20T22:33:06.134Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "雙人開飯豪飽餐$449起",
@@ -1100,9 +1026,10 @@
     "id": "pizzahut-18783",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-11T10:19:19.802Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "濃起司漢堡排比薩",
@@ -1116,9 +1043,10 @@
     "id": "pizzahut-19210",
     "brand": "pizzahut",
     "startDate": "2026-10-13",
+    "firstSeen": "2026-10-13",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-17T02:29:54.707Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "香辣麻奶火山濃起司漢堡排比薩",
@@ -1132,9 +1060,10 @@
     "id": "pizzahut-19211",
     "brand": "pizzahut",
     "startDate": "2026-10-13",
+    "firstSeen": "2026-10-13",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-17T02:29:54.707Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "單點超值系列飯麵 送玉米濃湯+巧克力QQ球5顆",
@@ -1146,9 +1075,10 @@
     "id": "pizzahut-19409",
     "brand": "pizzahut",
     "startDate": "2026-12-21",
+    "firstSeen": "2026-12-21",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-20T22:33:06.134Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "青花椒BBQ雙拼烤雞(8翅8腿)",
@@ -1164,9 +1094,10 @@
     "id": "pizzahut-19453",
     "brand": "pizzahut",
     "startDate": "2026-11-10",
+    "firstSeen": "2026-11-10",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-10T02:15:08.344Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "青花椒香麻烤雞(4翅4腿)",
@@ -1180,9 +1111,10 @@
     "id": "pizzahut-19455",
     "brand": "pizzahut",
     "startDate": "2026-11-10",
+    "firstSeen": "2026-11-10",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-10T02:15:08.344Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "手工義式薄比薩2個$309",
@@ -1198,9 +1130,10 @@
     "id": "pizzahut-19574",
     "brand": "pizzahut",
     "startDate": "2026-11-24",
+    "firstSeen": "2026-11-24",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-08T06:28:25.235Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "嫩牛大蝦雙拼大比薩半價加購四重起司火山再折$59",
@@ -1217,28 +1150,10 @@
     "id": "pizzahut-19587",
     "brand": "pizzahut",
     "startDate": "2026-11-24",
+    "firstSeen": "2026-11-24",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
-  },
-  {
-    "title": "嫩牛大蝦雙拼大比薩半價加購四重起司火山再折$59",
-    "description": "聖誕跨年限定！紅酒嫩牛松露大蝦雙拼大比薩，搭配四重濃起司鍋火山芝心餅皮，外帶單點54折！",
-    "discountPrice": 599,
-    "priceFrom": true,
-    "tags": [
-      "外帶",
-      "APP 專屬"
-    ],
-    "imageUrl": "https://img.pizzahut.com.tw/w230/94322cab363c9434ab0792b87031068f.jpg",
-    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1690&p_id=19587",
-    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
-    "id": "pizzahut-19587",
-    "brand": "pizzahut",
-    "startDate": "2026-11-24",
-    "endDate": "2026-12-29",
-    "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "期間限定！紅酒嫩牛松露大蝦雙拼大比薩半價",
@@ -1254,9 +1169,10 @@
     "id": "pizzahut-19588",
     "brand": "pizzahut",
     "startDate": "2026-11-24",
+    "firstSeen": "2026-11-24",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "聖誕跨年小套餐",
@@ -1272,9 +1188,10 @@
     "id": "pizzahut-19589",
     "brand": "pizzahut",
     "startDate": "2026-11-24",
+    "firstSeen": "2026-11-24",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "聖誕跨年大套餐",
@@ -1292,9 +1209,10 @@
     "id": "pizzahut-19590",
     "brand": "pizzahut",
     "startDate": "2026-11-24",
+    "firstSeen": "2026-11-24",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "四重濃起司鍋火山大套餐",
@@ -1310,9 +1228,10 @@
     "id": "pizzahut-19592",
     "brand": "pizzahut",
     "startDate": "2026-11-24",
+    "firstSeen": "2026-11-24",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "指定口味筆管麵套餐+$1送烤雞1腿1翅(BBQ/青花椒)",
@@ -1328,9 +1247,10 @@
     "id": "pizzahut-19688",
     "brand": "pizzahut",
     "startDate": "2026-12-18",
+    "firstSeen": "2026-12-18",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-17T22:53:07.980Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "單點五倍起司焗烤千層麵 送玉米濃湯+巧克力QQ球5顆",
@@ -1342,12 +1262,13 @@
     "id": "pizzahut-19691",
     "brand": "pizzahut",
     "startDate": "2026-12-18",
+    "firstSeen": "2026-12-18",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-17T22:53:07.980Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
-    "title": "APP專屬 - 聖誕超級大餐",
+    "title": "聖誕超級大餐",
     "description": "聖誕跨年限定產品大集合！紅酒嫩牛松露大蝦雙拼大比薩(免費升級四重濃起司鍋火山芝心餅皮, 價值$199)+聖誕花圈嫩雞芝心比薩+爆汁帶骨腸海陸拼盤+飲料1瓶(1.25L)3選1",
     "discountPrice": 1588,
     "priceFrom": true,
@@ -1360,9 +1281,10 @@
     "id": "pizzahut-19699",
     "brand": "pizzahut",
     "startDate": "2026-12-01",
+    "firstSeen": "2026-12-01",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-01T08:59:12.587Z"
+    "updatedAt": "2026-12-22T14:25:31.168Z"
   },
   {
     "title": "單點聖誕花圈嫩雞芝心比薩",
@@ -1376,9 +1298,10 @@
     "id": "pizzahut-19701",
     "brand": "pizzahut",
     "startDate": "2026-12-01",
+    "firstSeen": "2026-12-01",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-01T08:59:12.587Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "單買比薩娃娃零錢包一入(海鮮/夏威夷共兩款可自選)",
@@ -1391,9 +1314,10 @@
     "id": "pizzahut-19767",
     "brand": "pizzahut",
     "startDate": "2026-12-15",
+    "firstSeen": "2026-12-15",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-15T14:42:44.407Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "加購比薩娃娃零錢包一入(海鮮/夏威夷共兩款可自選)",
@@ -1406,24 +1330,10 @@
     "id": "pizzahut-19769",
     "brand": "pizzahut",
     "startDate": "2026-12-15",
+    "firstSeen": "2026-12-15",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
-  },
-  {
-    "title": "加購比薩娃娃零錢包一入(海鮮/夏威夷共兩款可自選)",
-    "discountPrice": 329,
-    "priceFrom": true,
-    "tags": [],
-    "imageUrl": "https://img.pizzahut.com.tw/w230/2f55625348fc1f5d8313f782e574a512.jpg",
-    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1668&p_id=19769",
-    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
-    "id": "pizzahut-19769",
-    "brand": "pizzahut",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-29",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-15T14:42:44.407Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "單買比薩娃娃零錢包兩入(海鮮/夏威夷共兩款各一隻)",
@@ -1436,24 +1346,10 @@
     "id": "pizzahut-19770",
     "brand": "pizzahut",
     "startDate": "2026-12-15",
+    "firstSeen": "2026-12-15",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
-  },
-  {
-    "title": "單買比薩娃娃零錢包兩入(海鮮/夏威夷共兩款各一隻)",
-    "discountPrice": 629,
-    "priceFrom": true,
-    "tags": [],
-    "imageUrl": "https://img.pizzahut.com.tw/w230/1394e4849aca9824797496e18bd632e3.jpg",
-    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1668&p_id=19770",
-    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
-    "id": "pizzahut-19770",
-    "brand": "pizzahut",
-    "startDate": "2026-12-15",
-    "endDate": "2026-12-29",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-15T14:42:44.407Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "Hot任選小比薩餐",
@@ -1467,9 +1363,10 @@
     "id": "pizzahut-2696",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-11T10:19:19.802Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "Hot任選大比薩餐",
@@ -1483,9 +1380,10 @@
     "id": "pizzahut-2704",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-10-11T10:19:19.802Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "聖誕跨年拼盤樂享餐",
@@ -1499,9 +1397,10 @@
     "id": "pizzahut-4453",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "Hot拼盤經典餐",
@@ -1517,9 +1416,10 @@
     "id": "pizzahut-4454",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "聖誕跨年拼盤豪華餐",
@@ -1535,9 +1435,10 @@
     "id": "pizzahut-4757",
     "brand": "pizzahut",
     "startDate": "2026-10-11",
+    "firstSeen": "2026-10-11",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-24T04:19:39.737Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "外帶大比薩送大比薩",
@@ -1554,69 +1455,43 @@
     "id": "pizzahut-7372",
     "brand": "pizzahut",
     "startDate": "2026-12-18",
+    "firstSeen": "2026-12-18",
     "endDate": "2026-12-29",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-17T22:53:07.980Z"
-  },
-  {
-    "title": "頂呱呱雙11優惠開炸！8塊狂歡桶359元起，再享辣味炸雞、雞翅銅板加購價！",
-    "description": "迎接一年一度雙11購物熱潮，台灣第一家本土速食品牌頂呱呱自主打…",
-    "discountPrice": 359,
-    "tags": [
-      "套餐"
-    ],
-    "startDate": "2026-11-03",
-    "endDate": "2026-12-29",
-    "imageUrl": "https://www.tkkfriedchicken.com/upload/news/b1578766f4261d36c1e200aa9acbe7260.jpg",
-    "orderUrl": "https://www.tkkinc.com.tw/tkkorder/",
-    "sourceUrl": "https://www.tkkfriedchicken.com/eventContent_618_%E9%A0%82%E5%91%B1%E5%91%B1%E9%9B%9911%E5%84%AA%E6%83%A0%E9%96%8B%E7%82%B8%EF%BC%818%E5%A1%8A%E7%8B%82%E6%AD%A1%E6%A1%B6359%E5%85%83%E8%B5%B7%EF%BC%8C%E5%86%8D%E4%BA%AB%E8%BE%A3%E5%91%B3%E7%82%B8%E9%9B%9E%E3%80%81%E9%9B%9E%E7%BF%85%E9%8A%85%E6%9D%BF%E5%8A%A0%E8%B3%BC%E5%83%B9%EF%BC%81.html",
-    "id": "tkk-618",
-    "brand": "tkk",
-    "endDateEstimated": true,
-    "updatedAt": "2026-11-10T02:15:08.344Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "平日限定！呱呱午茶時間！組合價最低$79起！",
     "description": "活動日期：2026.11.16(一) ~平日午後限定 活動時間：每週一-週五 13:0…",
-    "tags": [],
-    "startDate": "2026-11-11",
+    "discountPrice": 79,
+    "priceFrom": true,
+    "tags": [
+      "百元有找"
+    ],
+    "startDate": "2026-11-16",
     "endDate": "2026-12-29",
     "imageUrl": "https://www.tkkfriedchicken.com/upload/news/be48cb8e0a8316546a4bc63f6392371c8.jpg",
     "orderUrl": "https://www.tkkinc.com.tw/tkkorder/",
     "sourceUrl": "https://www.tkkfriedchicken.com/eventContent_620_%E5%B9%B3%E6%97%A5%E9%99%90%E5%AE%9A%EF%BC%81%E5%91%B1%E5%91%B1%E5%8D%88%E8%8C%B6%E6%99%82%E9%96%93%EF%BC%81%E7%B5%84%E5%90%88%E5%83%B9%E6%9C%80%E4%BD%8E$79%E8%B5%B7%EF%BC%81.html",
     "id": "tkk-620",
     "brand": "tkk",
+    "firstSeen": "2026-11-11",
     "endDateEstimated": true,
-    "updatedAt": "2026-11-17T02:29:54.707Z"
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "最強公雞「雞志」現身頂呱呱！《雞鬥士》聯名餐點、限定包裝與角色透卡1120登場！",
     "description": "「呱呱相挺，戰力覺醒」台灣第一家本土速食品牌頂呱呱攜手日系熱…",
     "tags": [],
-    "startDate": "2026-11-17",
-    "endDate": "2026-12-29",
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-27",
     "imageUrl": "https://www.tkkfriedchicken.com/upload/news/b77749af7fd632924d0c3e50ae08cfb69.jpg",
     "orderUrl": "https://www.tkkinc.com.tw/tkkorder/",
     "sourceUrl": "https://www.tkkfriedchicken.com/eventContent_621_%E6%9C%80%E5%BC%B7%E5%85%AC%E9%9B%9E%E3%80%8C%E9%9B%9E%E5%BF%97%E3%80%8D%E7%8F%BE%E8%BA%AB%E9%A0%82%E5%91%B1%E5%91%B1%EF%BC%81%E3%80%8A%E9%9B%9E%E9%AC%A5%E5%A3%AB%E3%80%8B%E8%81%AF%E5%90%8D%E9%A4%90%E9%BB%9E%E3%80%81%E9%99%90%E5%AE%9A%E5%8C%85%E8%A3%9D%E8%88%87%E8%A7%92%E8%89%B2%E9%80%8F%E5%8D%A11120%E7%99%BB%E5%A0%B4%EF%BC%81.html",
     "id": "tkk-621",
     "brand": "tkk",
-    "endDateEstimated": true,
-    "updatedAt": "2026-11-20T01:19:46.722Z"
-  },
-  {
-    "title": "頂呱呱黑五下殺！炸雞、呱呱包一次吃齊，66折現省232元，人氣單點51折起，享50元無限加購！",
-    "description": "感恩節黑色星期五購物熱潮，頂呱呱推出「黑五下殺」限時優惠，自…",
-    "discountPrice": 232,
-    "tags": [],
-    "startDate": "2026-11-26",
-    "endDate": "2026-12-29",
-    "imageUrl": "https://www.tkkfriedchicken.com/upload/news/b94c0e3be375f84bbe1cb5d10cff8c2f4.jpg",
-    "orderUrl": "https://www.tkkinc.com.tw/tkkorder/",
-    "sourceUrl": "https://www.tkkfriedchicken.com/eventContent_622_%E9%A0%82%E5%91%B1%E5%91%B1%E9%BB%91%E4%BA%94%E4%B8%8B%E6%AE%BA%EF%BC%81%E7%82%B8%E9%9B%9E%E3%80%81%E5%91%B1%E5%91%B1%E5%8C%85%E4%B8%80%E6%AC%A1%E5%90%83%E9%BD%8A%EF%BC%8C66%E6%8A%98%E7%8F%BE%E7%9C%81232%E5%85%83%EF%BC%8C%E4%BA%BA%E6%B0%A3%E5%96%AE%E9%BB%9E51%E6%8A%98%E8%B5%B7%EF%BC%8C%E4%BA%AB50%E5%85%83%E7%84%A1%E9%99%90%E5%8A%A0%E8%B3%BC%EF%BC%81.html",
-    "id": "tkk-622",
-    "brand": "tkk",
-    "endDateEstimated": true,
-    "updatedAt": "2026-11-27T02:16:37.621Z"
+    "firstSeen": "2026-11-17",
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
     "title": "頂呱呱「聖誕歡聚」限時5天！9塊炸雞桶399元，再送85折優惠券陪你吃到新年！",
@@ -1626,13 +1501,14 @@
       "套餐"
     ],
     "startDate": "2026-12-21",
-    "endDate": "2026-12-29",
+    "endDate": "2026-12-25",
     "imageUrl": "https://www.tkkfriedchicken.com/upload/news/b6ff4ce29b6f15f9646906faac74cc423.jpg",
     "orderUrl": "https://www.tkkinc.com.tw/tkkorder/",
     "sourceUrl": "https://www.tkkfriedchicken.com/eventContent_623_%E9%A0%82%E5%91%B1%E5%91%B1%E3%80%8C%E8%81%96%E8%AA%95%E6%AD%A1%E8%81%9A%E3%80%8D%E9%99%90%E6%99%825%E5%A4%A9%EF%BC%819%E5%A1%8A%E7%82%B8%E9%9B%9E%E6%A1%B6399%E5%85%83%EF%BC%8C%E5%86%8D%E9%80%8185%E6%8A%98%E5%84%AA%E6%83%A0%E5%88%B8%E9%99%AA%E4%BD%A0%E5%90%83%E5%88%B0%E6%96%B0%E5%B9%B4%EF%BC%81.html",
+    "originalPrice": 576,
     "id": "tkk-623",
     "brand": "tkk",
-    "endDateEstimated": true,
-    "updatedAt": "2026-12-22T01:35:37.691Z"
+    "firstSeen": "2026-12-21",
+    "updatedAt": "2026-12-22T14:19:35.208Z"
   }
 ]

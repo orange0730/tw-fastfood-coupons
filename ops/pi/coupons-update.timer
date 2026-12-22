@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily tw-fastfood-coupons update
+
+[Timer]
+OnCalendar=*-*-* 10:40:00 Asia/Taipei
+RandomizedDelaySec=10min
+# 關機錯過時，開機後補跑
+Persistent=true
+
+[Install]
+WantedBy=timers.target

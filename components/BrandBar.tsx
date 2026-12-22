@@ -1,5 +1,6 @@
+import { useEffect, useRef } from 'react';
 import clsx from 'clsx';
-import { LayoutGrid } from 'lucide-react';
+import { LayoutGrid, Star } from 'lucide-react';
 import { BRANDS } from '@/lib/brands';
 import BrandMark from './BrandMark';
 
@@ -11,26 +12,41 @@ const chip = (active: boolean) =>
       : 'border-stone-200 bg-white text-stone-700 hover:border-stone-400 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200 dark:hover:border-stone-500',
   );
 
-const Count = ({ n, active }: { n?: number; active: boolean }) =>
-  n == null ? null : (
-    <span className={clsx('tabular text-xs', active ? 'opacity-70' : 'text-stone-400 dark:text-stone-500')}>{n}</span>
-  );
+const Count = ({ n, active }: { n: number; active: boolean }) => (
+  <span className={clsx('tabular text-xs', active ? 'opacity-70' : 'text-stone-400 dark:text-stone-500')}>{n}</span>
+);
 
 export default function BrandBar({
   value,
   onChange,
   counts,
+  favorites,
+  stale,
 }: {
   value: string;
   onChange: (v: string) => void;
-  counts: Record<string, number> | null;
+  counts: Record<string, number>;
+  /** 常吃品牌，排在最前面 */
+  favorites: readonly string[];
+  /** 官網暫時無法讀取的品牌：即使沒有優惠也保留按鈕，點了會說明原因 */
+  stale: Record<string, string>;
 }) {
-  const total = counts ? Object.values(counts).reduce((a, b) => a + b, 0) : undefined;
-  // 有資料的品牌排前面，沒資料的品牌不顯示，避免點了得到空結果
-  const brands = BRANDS.filter((b) => b.id !== 'other' && (!counts || counts[b.id]));
+  const nav = useRef<HTMLElement>(null);
+  // 從分享連結進來時，選取的品牌可能在畫面外：只水平捲動品牌列，不動頁面
+  useEffect(() => {
+    const el = nav.current?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (el && nav.current) nav.current.scrollTo({ left: el.offsetLeft - (nav.current.clientWidth - el.offsetWidth) / 2 });
+  }, [value]);
+
+  const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  // 沒有符合優惠的品牌不顯示，避免點了得到空結果（目前選取的例外，否則按鈕會憑空消失）
+  const isFav = (id: string) => favorites.includes(id);
+  const brands = BRANDS.filter((b) => b.id !== 'other' && (counts[b.id] || b.id in stale || b.id === value)).sort(
+    (a, b) => Number(isFav(b.id)) - Number(isFav(a.id)),
+  );
 
   return (
-    <nav aria-label="依品牌篩選" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 py-0.5">
+    <nav ref={nav} aria-label="依品牌篩選" className="no-scrollbar relative -mx-4 flex gap-2 overflow-x-auto px-4 py-0.5">
       <button type="button" className={chip(value === 'all')} aria-pressed={value === 'all'} onClick={() => onChange('all')}>
         <span className="grid h-7 w-7 place-items-center rounded-md bg-stone-100 text-stone-600 dark:bg-stone-800 dark:text-stone-300">
           <LayoutGrid className="h-3.5 w-3.5" />
@@ -50,7 +66,8 @@ export default function BrandBar({
           >
             <BrandMark brand={b.id} />
             {b.name}
-            <Count n={counts?.[b.id]} active={active} />
+            {isFav(b.id) && <Star aria-label="常吃" className="h-3.5 w-3.5 fill-amber-500 text-amber-500" />}
+            <Count n={counts[b.id] ?? 0} active={active} />
           </button>
         );
       })}

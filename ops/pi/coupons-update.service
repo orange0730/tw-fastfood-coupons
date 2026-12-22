@@ -1,0 +1,10 @@
+[Unit]
+Description=Update tw-fastfood-coupons data
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=orange
+ExecStart=/usr/bin/env bash /home/orange/tw-fastfood-coupons/ops/pi/update.sh
+TimeoutStartSec=15min

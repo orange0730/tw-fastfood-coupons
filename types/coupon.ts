@@ -21,6 +21,8 @@ export interface Coupon {
   priceFrom?: boolean;
   tags: string[]; // 如：'買一送一', '早餐', '外送', '百元有找'
   startDate?: string;
+  /** 本站第一次抓到的日期，用於「新上架」 */
+  firstSeen?: string;
   endDate: string; // 格式 YYYY-MM-DD
   /** 官方未公布截止日，endDate 為爬蟲推估（每次爬取會延長，下架即消失） */
   endDateEstimated?: boolean;
@@ -36,13 +38,17 @@ export interface Coupon {
   demo?: boolean;
 }
 
-export type SortKey = 'expiring_soon' | 'newest' | 'discount';
+export type SortKey = 'recommended' | 'price' | 'newest' | 'expiring_soon';
 
 /** API 回傳時附加的衍生欄位 */
 export interface CouponView extends Coupon {
   expired: boolean;
   daysLeft: number;
   discountPercent: number | null;
+  /** 適合人數（1、2、3 = 3 人以上），由名稱與份量推估；判斷不出來為空陣列 */
+  people: number[];
+  /** 來源已多日無法更新：最後成功抓取的時間 */
+  staleSince?: string;
 }
 
 /** 爬蟲每次執行寫入 data/meta.json */

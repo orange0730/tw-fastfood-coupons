@@ -14,17 +14,19 @@
  * 合併規則：
  *   1. 來源成功 → 該品牌的爬蟲資料以本次結果「整批取代」（官方下架即消失）。
  *   2. 來源失敗 → 保留該品牌上次的資料（優雅 Fallback），不影響其他品牌。
+ *      沿用的資料過期後就移除，不會一直留著。
  *   3. 只要有任一來源成功，就移除 seed 產生的示範資料。
  *   4. 優惠內容沒變就不改寫 coupons.json。
  *   5. 每次執行都更新 data/meta.json（檢查時間、各來源狀態），網站據此顯示「最後檢查」與資料來源；
  *      每日一次的 commit 也讓公開 repo 的排程不會因 60 天無活動被 GitHub 自動停用。
  *
- * 請遵守各站 robots.txt 與使用條款，並維持低頻率（每日一次）。
+ * 請遵守各站 robots.txt 與使用條款，並維持低頻率（每日最多三次）；官網明確拒絕自動讀取時（403、驗證頁）不繞過。
  */
 import { promises as fs } from 'fs';
 import path from 'path';
 import * as cheerio from 'cheerio';
 import type { BrandId, Coupon } from '../types/coupon';
+import { dedupeByKey, isNotPromo, num, parseEventPeriod, parsePrice } from './parse';
 
 const DATA_FILE = path.join(process.cwd(), 'data', 'coupons.json');
 const META_FILE = path.join(process.cwd(), 'data', 'meta.json');
@@ -54,12 +56,19 @@ const fmtDate = (d: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/
 const today = () => fmtDate(new Date());
 const plusDays = (n: number) => fmtDate(new Date(Date.now() + n * 86_400_000));
 
+/** 連線中斷、逾時或 5xx 時等 5 秒再試一次；403 等明確拒絕不重試，尊重官網的限制 */
 async function get(url: string, init: RequestInit = {}): Promise<Response> {
-  const res = await fetch(url, {
-    ...init,
-    headers: { 'User-Agent': UA, 'Accept-Language': 'zh-TW,zh;q=0.9', ...init.headers },
-    signal: AbortSignal.timeout(20_000),
-  });
+  const attempt = () =>
+    fetch(url, {
+      ...init,
+      headers: { 'User-Agent': UA, 'Accept-Language': 'zh-TW,zh;q=0.9', ...init.headers },
+      signal: AbortSignal.timeout(20_000),
+    });
+  let res = await attempt().catch(() => null);
+  if (!res || (res.status >= 500 && res.status < 600)) {
+    await new Promise((r) => setTimeout(r, 5_000));
+    res = await attempt();
+  }
   if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
   return res;
 }
@@ -85,10 +94,6 @@ const clean = (s: string | undefined) =>
     .replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200B}-\u{200D}\u{2060}]/gu, '')
     .replace(/\s+/g, ' ')
     .trim();
-const num = (s: string | undefined) => {
-  const n = Number((s ?? '').replace(/[^\d.]/g, ''));
-  return Number.isFinite(n) && n > 0 ? n : undefined;
-};
 
 function guessTags(text: string): string[] {
   const t = new Set<string>();
@@ -219,7 +224,7 @@ const pizzahut: Source = {
 
       out.push({
         key: pid,
-        title: title.replace(/^APP專屬-/, ''),
+        title: title.replace(/^APP專屬\s*-\s*/, ''),
         description: desc && desc !== title ? desc : undefined,
         discountPrice: price,
         priceFrom: /起/.test(priceText) || undefined,
@@ -251,14 +256,17 @@ const dominos: Source = {
       const img = box.find('img').first();
       const src = img.attr('src');
       const fromFile = src ? decodeURIComponent(src.split('/').pop()!).replace(/banner.*$/i, '').trim() : '';
-      const title = fromFile || clean(img.attr('alt')) || '線上訂購優惠';
+      const alt = clean(img.attr('alt'));
+      const title = (fromFile || alt || '線上訂購優惠').replace(/[-_\s]+$/, '');
       const pickup = /pickup/.test(href);
       byCode.set(code, {
         key: code,
         title: pickup ? `${title}（外帶）` : title,
-        description: clean(img.attr('alt')) || undefined,
+        // 圖片說明常只是內部代號（BOGO、keychron）或售價（1099），不當成說明文字
+        description: /[\u4e00-\u9fff]/.test(alt) && alt !== title ? alt : undefined,
+        discountPrice: /^\d{3,4}$/.test(alt) ? Number(alt) : undefined,
         code,
-        tags: [...new Set([...guessTags(`${title} ${img.attr('alt') ?? ''}`), ...(pickup ? ['外帶'] : [])])],
+        tags: [...new Set([...guessTags(`${title} ${alt}`), ...(pickup ? ['外帶'] : [])])],
         imageUrl: src ? new URL(src, base).toString() : undefined,
         conditions: '選擇外送地址或外帶門市後即可套用。',
         orderUrl: new URL(href, base).toString(),
@@ -277,7 +285,7 @@ const tkk: Source = {
   async crawl() {
     const base = 'https://www.tkkfriedchicken.com/event.html';
     const $ = await getHtml(base);
-    const out: Draft[] = [];
+    const found: Draft[] = [];
     $('.announcement--content').each((_, el) => {
       const $el = $(el);
       const href = $el.find('a.announcement--pic').attr('href') ?? '';
@@ -288,13 +296,14 @@ const tkk: Source = {
       // 只收錄與優惠有關的活動，略過周邊商品、門市公告等
       if (!/優惠|折|送|\$|元|限定|套餐|加購/.test(fullTitle) || /周邊/.test(fullTitle)) return;
       const date = clean($el.find('.date').text()).replaceAll('.', '-');
-      const price = num(fullTitle.match(/(\d{2,4})\s*元/)?.[1]);
+      const { price, from } = parsePrice(fullTitle);
       const range = parseRange(fullTitle);
-      out.push({
+      found.push({
         key: id,
         title: fullTitle,
         description: clean($el.find('.announcement--caption p').text()).replace(/\.\.\.$/, '…') || undefined,
         discountPrice: price,
+        priceFrom: from,
         tags: withPriceTag(guessTags(fullTitle), price),
         startDate: range?.start ?? (/^\d{4}-\d{2}-\d{2}$/.test(date) ? date : undefined),
         endDate: range?.end,
@@ -303,7 +312,28 @@ const tkk: Source = {
         sourceUrl: new URL(href, base).toString(),
       });
     });
-    return out;
+
+    // 列表頁會留著早就結束的活動，正式期間與原價只寫在活動頁內文
+    const detailed = await mapLimit(found, 3, async (d) => {
+      try {
+        const $p = await getHtml(d.sourceUrl);
+        $p('script, style, header, footer, nav').remove();
+        const text = clean($p('body').text());
+        const period = parseEventPeriod(text);
+        const original = d.discountPrice
+          ? num(text.match(new RegExp(`${d.discountPrice}\\s*元\\s*[(（]原價\\s*(\\d+)`))?.[1])
+          : undefined;
+        return {
+          ...d,
+          startDate: period.start ?? d.startDate,
+          endDate: period.end ?? d.endDate,
+          originalPrice: original && original > d.discountPrice! ? original : undefined,
+        };
+      } catch {
+        return d; // 單一活動頁失敗：沿用列表頁資訊
+      }
+    });
+    return detailed.filter((d) => !d.endDate || d.endDate >= today());
   },
 };
 
@@ -333,7 +363,7 @@ const mos: Source = {
           .replace(/[-_]?\d{6}$/, '')
           .slice(0, 60);
         // 略過點餐方式、名單、抽獎等非優惠公告
-        if (!title || /點餐|KIOSK|循環杯|名單|抽獎/i.test(title)) continue;
+        if (!title || isNotPromo(title) || /點餐|KIOSK|循環杯|名單|抽獎/i.test(title)) continue;
         const range = parseRange(title);
         out.push({
           key: new URL(href).searchParams.get('id')!,
@@ -411,6 +441,7 @@ const burgerking: Source = {
       // 「漢堡王雙人餐｜國王特選雙人餐：最高現省$150！」→「最高現省$150！」
       const desc = descs[i].replace(/^[^｜]*｜/, '').replace(/^[^：]{1,24}：/, '');
       const title = it.name.replace(/^[(（]官網獨家[)）]\s*/, '');
+      const original = num(desc.match(/原價\s*\$?\s*(\d+)/)?.[1]);
       const tags = new Set(guessTags(`${it.name} ${desc} ${it.sections.join(' ')}`));
       for (const s of it.sections) for (const t of BK_SECTION_TAGS[s] ?? []) tags.add(t);
       return {
@@ -418,6 +449,7 @@ const burgerking: Source = {
         title,
         description: desc && desc !== title ? desc : undefined,
         discountPrice: it.price,
+        originalPrice: original && it.price && original > it.price ? original : undefined,
         tags: withPriceTag([...tags], it.price),
         imageUrl: it.img,
         conditions: `${it.sections.join('、') || '優惠券'}。官網線上訂購價格，實際供應以結帳頁為準。`,
@@ -542,7 +574,7 @@ async function readJson<T>(file: string, fallback: T): Promise<T> {
   }
 }
 
-const sig = (c: Coupon) => JSON.stringify({ ...c, updatedAt: '', endDate: c.endDateEstimated ? '' : c.endDate });
+const sig = (c: Coupon) => JSON.stringify({ ...c, updatedAt: '', firstSeen: '', endDate: c.endDateEstimated ? '' : c.endDate });
 
 async function main() {
   const existing = await readJson<Coupon[]>(DATA_FILE, []);
@@ -553,7 +585,7 @@ async function main() {
   const results = await Promise.all(
     SOURCES.map(async (src) => {
       try {
-        const drafts = await src.crawl();
+        const drafts = dedupeByKey(await src.crawl()).filter((d) => !isNotPromo(d.title));
         if (!drafts.length) throw new Error('0 items');
         console.log(`[ok]   ${src.brand}: ${drafts.length} items`);
         return { src, drafts, error: undefined };
@@ -566,7 +598,10 @@ async function main() {
   );
 
   const succeeded = new Set(results.filter((r) => r.drafts).map((r) => r.src.brand));
-  const next: Coupon[] = existing.filter((c) => !c.demo && !succeeded.has(c.brand));
+  const next: Coupon[] = existing.filter(
+    // 來源失敗時沿用舊資料，但已過期的不再留著
+    (c) => !c.demo && !succeeded.has(c.brand) && !isNotPromo(c.title) && c.endDate >= today(),
+  );
 
   for (const { src, drafts } of results) {
     if (!drafts) continue;
@@ -578,6 +613,7 @@ async function main() {
         id,
         brand: src.brand,
         startDate: d.startDate ?? prev?.startDate ?? today(),
+        firstSeen: prev ? (prev.firstSeen ?? prev.startDate) : today(),
         endDate: d.endDate ?? plusDays(ESTIMATED_DAYS),
         endDateEstimated: d.endDate ? undefined : true,
         updatedAt: prev?.updatedAt ?? now,
