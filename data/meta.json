@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T22:33:06.134Z",
+  "checkedAt": "2026-12-22T01:35:37.691Z",
   "sources": [
     {
       "brand": "mcdonalds",
@@ -16,24 +16,23 @@
       "url": "https://www.kfcclub.com.tw/coupon",
       "ok": true,
       "count": 7,
-      "lastSuccess": "2026-12-20T22:33:06.134Z"
+      "lastSuccess": "2026-12-22T01:35:37.691Z"
     },
     {
       "brand": "pizzahut",
       "label": "必勝客官網「優惠推薦」",
       "url": "https://www.pizzahut.com.tw/promotions/",
       "ok": true,
-      "count": 42,
-      "lastSuccess": "2026-12-20T22:33:06.134Z"
+      "count": 39,
+      "lastSuccess": "2026-12-22T01:35:37.691Z"
     },
     {
       "brand": "dominos",
       "label": "達美樂官網首頁優惠",
       "url": "https://www.dominos.com.tw/",
-      "ok": false,
+      "ok": true,
       "count": 3,
-      "lastSuccess": "2026-12-19T22:17:41.914Z",
-      "error": "HTTP 403 https://www.dominos.com.tw/"
+      "lastSuccess": "2026-12-22T01:35:37.691Z"
     },
     {
       "brand": "mos",
@@ -49,8 +48,8 @@
       "label": "漢堡王官網「優惠券」",
       "url": "https://www.burgerking.com.tw/category/6",
       "ok": true,
-      "count": 28,
-      "lastSuccess": "2026-12-20T22:33:06.134Z"
+      "count": 26,
+      "lastSuccess": "2026-12-22T01:35:37.691Z"
     },
     {
       "brand": "tkk",
@@ -58,7 +57,7 @@
       "url": "https://www.tkkfriedchicken.com/event.html",
       "ok": true,
       "count": 5,
-      "lastSuccess": "2026-12-20T22:33:06.134Z"
+      "lastSuccess": "2026-12-22T01:35:37.691Z"
     }
   ]
 }
