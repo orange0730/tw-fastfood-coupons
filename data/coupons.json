@@ -731,7 +731,7 @@
       "套餐"
     ],
     "startDate": "2026-12-22",
-    "endDate": "2027-01-01",
+    "endDate": "2027-01-02",
     "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2026/0112SHAKE_H.jpg",
     "conditions": "實際優惠內容以麥當勞APP及門市公告為準。",
     "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/20251119grimaceshere.html",
@@ -781,7 +781,7 @@
     "description": "法國直送！現烤法點每日新鮮出爐",
     "tags": [],
     "startDate": "2026-10-12",
-    "endDate": "2027-01-01",
+    "endDate": "2027-01-02",
     "imageUrl": "https://www.mcdonalds.com/content/dam/sites/tw/hero/2025/McCafe%CC%81-%E6%B3%95%E9%BB%9E%E8%87%AA%E7%94%B1%E9%85%8D_2336x1040_0314.png",
     "conditions": "實際優惠內容以麥當勞APP及門市公告為準。",
     "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/whats-hot/McCafe-Bakery.html",
@@ -798,7 +798,7 @@
       "APP 專屬"
     ],
     "startDate": "2026-09-23",
-    "endDate": "2027-01-01",
+    "endDate": "2027-01-02",
     "conditions": "麥當勞 APP 僅相容於 iOS 17 以上或Android 10.0.0 以上版本之智慧型手機，GooglePlay商店須更新至最新版本並通過驗證，且需於網路連線良好狀態下使用。",
     "sourceUrl": "https://www.mcdonalds.com/tw/zh-tw/digital/mcdapp.html",
     "id": "mcdonalds-mcdapp",
@@ -859,6 +859,25 @@
     "endDate": "2027-01-02",
     "endDateEstimated": true,
     "updatedAt": "2026-12-22T14:19:35.208Z"
+  },
+  {
+    "title": "必勝雙人套餐$299",
+    "description": "指定個人比薩或紙包系列2份+指定副食2份+指定飲料2杯。",
+    "discountPrice": 299,
+    "priceFrom": true,
+    "tags": [
+      "套餐"
+    ],
+    "imageUrl": "https://img.pizzahut.com.tw/w230/612e636cc969310621d5315bcdef795c.jpg",
+    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1674&p_id=14218",
+    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
+    "id": "pizzahut-14218",
+    "brand": "pizzahut",
+    "startDate": "2026-12-26",
+    "firstSeen": "2026-12-26",
+    "endDate": "2027-01-02",
+    "endDateEstimated": true,
+    "updatedAt": "2026-12-26T02:42:23.127Z"
   },
   {
     "title": "外帶大比薩送大比薩（火山系列）",
@@ -937,6 +956,42 @@
     "endDate": "2027-01-02",
     "endDateEstimated": true,
     "updatedAt": "2026-12-22T14:19:35.208Z"
+  },
+  {
+    "title": "手工義式薄比薩_雙人餐",
+    "description": "手工義式薄比薩*2+副食*2+飲料*2。",
+    "discountPrice": 419,
+    "priceFrom": true,
+    "tags": [
+      "套餐"
+    ],
+    "imageUrl": "https://img.pizzahut.com.tw/w230/4da36a9cce40e24ffc579a60ef1679a5.jpg",
+    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1674&p_id=17508",
+    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
+    "id": "pizzahut-17508",
+    "brand": "pizzahut",
+    "startDate": "2026-12-26",
+    "firstSeen": "2026-12-26",
+    "endDate": "2027-01-02",
+    "endDateEstimated": true,
+    "updatedAt": "2026-12-26T02:42:23.127Z"
+  },
+  {
+    "title": "副食買A送B / $69起",
+    "description": "購買A區任一副食品項，即可任選B區任一品項 A區：小份雞軟骨/酥炸杏鮑菇/酥炸嫩雞球/起司三重奏豬肉條/大份薯金幣/墨西哥芝心腸3條/蜜桃冰心起司塔1顆 B區：QQ球4顆、百事可樂330ml、七喜330ml、原萃綠茶580ml、冰藏起司塔1顆",
+    "tags": [
+      "買一送一"
+    ],
+    "imageUrl": "https://img.pizzahut.com.tw/w230/df726569ede8eb1df02ab9b13e4bf7f6.jpg",
+    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1674&p_id=17620",
+    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
+    "id": "pizzahut-17620",
+    "brand": "pizzahut",
+    "startDate": "2026-12-26",
+    "firstSeen": "2026-12-26",
+    "endDate": "2027-01-02",
+    "endDateEstimated": true,
+    "updatedAt": "2026-12-26T02:42:23.127Z"
   },
   {
     "title": "雙人開飯豪飽餐$449起",
@@ -1144,6 +1199,40 @@
     "endDate": "2027-01-02",
     "endDateEstimated": true,
     "updatedAt": "2026-12-22T14:19:35.208Z"
+  },
+  {
+    "title": "指定口味筆管麵套餐+$1送烤雞1腿1翅(BBQ/青花椒)",
+    "description": "購買以下指定口味筆管麵L/XL套餐，+$1送BBQ烤雞1腿1翅 (BBQ/青花椒擇一) (1)青醬干貝鱈魚筆管麵 (2)白醬干貝鱈魚筆管麵 (3)川香麻奶雪花牛筆管麵",
+    "discountPrice": 190,
+    "priceFrom": true,
+    "tags": [
+      "套餐"
+    ],
+    "imageUrl": "https://img.pizzahut.com.tw/w230/082f714e4de82234f1c5257f0d0ed664.jpg",
+    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1674&p_id=19688",
+    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
+    "id": "pizzahut-19688",
+    "brand": "pizzahut",
+    "startDate": "2026-12-26",
+    "firstSeen": "2026-12-26",
+    "endDate": "2027-01-02",
+    "endDateEstimated": true,
+    "updatedAt": "2026-12-26T02:42:23.127Z"
+  },
+  {
+    "title": "單點五倍起司焗烤千層麵 送玉米濃湯+巧克力QQ球5顆",
+    "description": "單點 五倍起司焗烤千層麵 送 玉米濃湯+巧克力QQ球5顆",
+    "tags": [],
+    "imageUrl": "https://img.pizzahut.com.tw/w230/d714c9b592c2d81e0222d7757032eeaa.jpg",
+    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1674&p_id=19691",
+    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
+    "id": "pizzahut-19691",
+    "brand": "pizzahut",
+    "startDate": "2026-12-26",
+    "firstSeen": "2026-12-26",
+    "endDate": "2027-01-02",
+    "endDateEstimated": true,
+    "updatedAt": "2026-12-26T02:42:23.127Z"
   },
   {
     "title": "聖誕超級大餐",
