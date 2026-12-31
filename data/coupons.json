@@ -487,10 +487,10 @@
   },
   {
     "title": "元旦1199",
-    "description": "跨年限定_1199",
+    "description": "跨年_簡化1199",
     "code": "059987",
     "tags": [],
-    "imageUrl": "https://www.dominos.com.tw/media/4qcjlnbn/%E5%85%83%E6%97%A61199banner-500x500.jpg",
+    "imageUrl": "https://www.dominos.com.tw/media/nnalg3bm/%E5%85%83%E6%97%A61199banner-500x500-1.jpg",
     "conditions": "選擇外送地址或外帶門市後即可套用。",
     "orderUrl": "https://order.dominos.com.tw/?vc=059987",
     "codeAutoApplied": true,
@@ -501,11 +501,11 @@
     "firstSeen": "2026-12-31",
     "endDate": "2027-01-07",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-31T02:45:55.507Z"
+    "updatedAt": "2026-12-31T11:38:51.182Z"
   },
   {
     "title": "元旦999",
-    "description": "跨年限定_簡化999",
+    "description": "跨年_簡化999",
     "code": "424011",
     "tags": [],
     "imageUrl": "https://www.dominos.com.tw/media/b0akth5f/%E5%85%83%E6%97%A6999banner-500x500.jpg",
@@ -519,11 +519,11 @@
     "firstSeen": "2026-12-31",
     "endDate": "2027-01-07",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-31T02:45:55.507Z"
+    "updatedAt": "2026-12-31T11:38:51.182Z"
   },
   {
     "title": "買大送大plus可樂",
-    "description": "跨年限定_買大送大590",
+    "description": "買大送大590",
     "code": "980325",
     "tags": [
       "買一送一"
@@ -539,7 +539,7 @@
     "firstSeen": "2026-12-31",
     "endDate": "2027-01-07",
     "endDateEstimated": true,
-    "updatedAt": "2026-12-31T02:45:55.507Z"
+    "updatedAt": "2026-12-31T11:38:51.182Z"
   },
   {
     "title": "經典分享桶",
