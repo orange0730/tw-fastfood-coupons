@@ -882,6 +882,25 @@
     "updatedAt": "2026-12-22T14:19:35.208Z"
   },
   {
+    "title": "必勝雙人餐 $299",
+    "description": "指定個人比薩或飯麵*2+指定副食*2+指定飲料*2",
+    "discountPrice": 299,
+    "priceFrom": true,
+    "tags": [
+      "套餐"
+    ],
+    "imageUrl": "https://img.pizzahut.com.tw/w230/612e636cc969310621d5315bcdef795c.jpg",
+    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1674&p_id=14218",
+    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
+    "id": "pizzahut-14218",
+    "brand": "pizzahut",
+    "startDate": "2027-01-02",
+    "firstSeen": "2027-01-02",
+    "endDate": "2027-01-09",
+    "endDateEstimated": true,
+    "updatedAt": "2027-01-02T10:54:16.019Z"
+  },
+  {
     "title": "一公尺派對盒",
     "description": "大比薩3個(限方形帕瑪森鬆厚餅皮)+指定副食組合。 雞柳條視門市庫存，如不足會改以嫩雞球替代",
     "discountPrice": 2349,
@@ -957,6 +976,42 @@
     "endDate": "2027-01-09",
     "endDateEstimated": true,
     "updatedAt": "2026-12-29T02:30:22.887Z"
+  },
+  {
+    "title": "手工義式薄比薩雙人餐 $419",
+    "description": "手工義式薄比薩*2+副指定副食*2+指定飲料*2",
+    "discountPrice": 419,
+    "priceFrom": true,
+    "tags": [
+      "套餐"
+    ],
+    "imageUrl": "https://img.pizzahut.com.tw/w230/4da36a9cce40e24ffc579a60ef1679a5.jpg",
+    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1674&p_id=17508",
+    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
+    "id": "pizzahut-17508",
+    "brand": "pizzahut",
+    "startDate": "2027-01-02",
+    "firstSeen": "2027-01-02",
+    "endDate": "2027-01-09",
+    "endDateEstimated": true,
+    "updatedAt": "2027-01-02T10:54:16.019Z"
+  },
+  {
+    "title": "副食買A送B 自由選",
+    "description": "購買A區任一副食品項，即可任選B區任一品項 A區：小份雞軟骨/酥炸杏鮑菇/酥炸嫩雞球/大份薯金幣 B區：QQ球4顆、百事可樂330ml、七喜330ml、原萃綠茶580ml、冰藏起司塔1顆",
+    "tags": [
+      "買一送一"
+    ],
+    "imageUrl": "https://img.pizzahut.com.tw/w230/19869b141754228016146ca17bca70f0.jpg",
+    "orderUrl": "https://www.pizzahut.com.tw/order/?mode=step_2&cu=1674&p_id=17620",
+    "sourceUrl": "https://www.pizzahut.com.tw/promotions/",
+    "id": "pizzahut-17620",
+    "brand": "pizzahut",
+    "startDate": "2027-01-02",
+    "firstSeen": "2027-01-02",
+    "endDate": "2027-01-09",
+    "endDateEstimated": true,
+    "updatedAt": "2027-01-02T10:54:16.019Z"
   },
   {
     "title": "雙人開飯豪飽餐$449起",
